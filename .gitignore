@@ -1,0 +1,15 @@
+﻿# 打包产物：可用 PyInstaller 重新生成（147MB），不进仓库
+dist/
+build/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
